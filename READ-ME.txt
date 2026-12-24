@@ -1,0 +1,4 @@
+EDIT: unzip, open editor.html, tap Edit, then "Save content.js".
+Move the downloaded file into site/js/ and replace the old content.js (the name must be exactly content.js).
+SHARE: upload ONLY the "site" folder to your host (for example Netlify). Keep editor.html and editor.js private.
+After any change, upload the "site" folder again.
